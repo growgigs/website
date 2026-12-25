@@ -242,8 +242,8 @@ NOTE: Trustpilot-specific timelines, percentages, and other numeric claims found
 
 ## Refill batch 13 (queue dropped to 5 after this run)
 - [x] Can a Negative Recommendation Be Removed From Nextdoor? | google-review-removal.html | A neighborhood-app recommendation platform not yet covered, distinct from the broader social and review platforms already addressed. | published as blog-nextdoor-recommendation-removal.html
-- [ ] Can a Review Be Removed From Apple Maps, and Does Its Process Differ From Google Business Profile? | local-seo-services.html | An Apple Maps removal process angle not yet covered despite extensive GBP coverage.
-- [ ] Can a Review Be Removed From Bing Places for Business? | google-review-removal.html | A Bing Places removal angle not yet covered, a secondary local listing platform many businesses overlook.
+- [x] Can a Review Be Removed From Apple Maps, and Does Its Process Differ From Google Business Profile? | local-seo-services.html | An Apple Maps removal process angle not yet covered despite extensive GBP coverage. | published as blog-apple-maps-review-removal.html
+- [x] Can a Review Be Removed From Bing Places for Business? | google-review-removal.html | A Bing Places removal angle not yet covered, a secondary local listing platform many businesses overlook. | published as blog-bing-places-review-removal.html
 - [ ] Can a Negative Review Be Removed From Clutch, the B2B Agency Review Platform? | google-review-removal.html | A B2B services/agency review platform distinct from the software-focused G2/Capterra post already covered.
 - [ ] Can a Review Be Removed From Comparably, the Employer Culture Review Site? | google-review-removal.html | An employer-culture review platform distinct from the Glassdoor and Indeed posts already covered, with its own rating categories and moderation approach.
 - [ ] Can a Negative App Store or Google Play Review Be Removed for a Business's Mobile App? | google-review-removal.html | A mobile-app-store review removal angle not yet covered by any existing post.
